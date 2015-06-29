@@ -1,1 +1,0 @@
-<iframe src="https://raw.githubusercontent.com/crask/resource-calculator/master/memcache.html"></iframe>
